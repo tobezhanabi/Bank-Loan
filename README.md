@@ -133,7 +133,7 @@ One table, `financial_loan_raw`, with 38,576 rows and 24 columns, one row per lo
 | Nov 2021 | 4,035 | 47.75 | 50.13 |
 | Dec 2021 | 4,314 | 53.98 | 58.07 |
 
-![Monthly funded vs received](charts/monthly_trend.png)
+![Monthly funded vs received](/monthly_trend.png)
 
 ### 2.4 Good versus bad loans
 
@@ -159,7 +159,7 @@ By status: Fully Paid 32,145 loans, Current 1,098, Charged Off 5,333. Charged-of
 |  36 months | 28,237 | 273.0 | 294.7 | 107.9% | 10.7% | 11.03% |
 |  60 months | 10,339 | 162.7 | 178.4 | 109.6% | 22.3% | 14.83% |
 
-![Term risk](charts/term_risk.png)
+![Term risk](/term_risk.png)
 
 **Credit grade**
 
@@ -173,7 +173,7 @@ By status: Fully Paid 32,145 loans, Current 1,098, Charged Off 5,333. Charged-of
 | F | 1,028 | 18.9 | 21.0 | 111.1% | 30.3% | 19.74% |
 | G | 313 | 6.3 | 7.3 | 114.5% | 31.3% | 21.40% |
 
-![Grade risk](charts/grade_risk.png)
+![Grade risk](/grade_risk.png)
 
 **Loan purpose**
 
@@ -194,7 +194,7 @@ By status: Fully Paid 32,145 loans, Current 1,098, Charged Off 5,333. Charged-of
 | vacation | 352 | 2.0 | 2.1 | 107.6% | 14.2% | 10.88% |
 | renewable_energy | 94 | 0.8 | 0.9 | 106.3% | 18.1% | 11.50% |
 
-![Purpose](charts/purpose.png)
+![Purpose](/purpose.png)
 
 **Home ownership**
 
@@ -245,7 +245,7 @@ By status: Fully Paid 32,145 loans, Current 1,098, Charged Off 5,333. Charged-of
 | GA | 1,355 | 15.5 | 16.7 | 108.1% | 15.3% | 11.96% |
 | MA | 1,310 | 15.1 | 16.7 | 110.8% | 11.5% | 11.87% |
 
-![Top states](charts/top_states.png)
+![Top states](/top_states.png)
 
 ### 2.6 Insights
 
