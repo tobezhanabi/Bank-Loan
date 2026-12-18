@@ -146,7 +146,7 @@ One table, `financial_loan_raw`, with 38,576 rows and 24 columns, one row per lo
 | Average interest rate | 11.76% | 13.88% |
 | Average DTI | 13.22% | 14.00% |
 
-![Good vs bad](charts/good_vs_bad.png)
+![Good vs bad](/good_vs_bad.png)
 
 By status: Fully Paid 32,145 loans, Current 1,098, Charged Off 5,333. Charged-off loans carry higher average interest rates and DTI than fully paid loans (13.88% vs 11.64%, and 14.00% vs 13.17%), which is consistent with risk-based pricing but also shows that higher rates did not compensate for the losses in this period.
 
