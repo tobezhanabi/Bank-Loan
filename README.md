@@ -374,7 +374,7 @@ Technical notes:
 
 ### 4.3 Next steps
 
-- Build a logistic regression or gradient-boosted model to estimate probability of charge-off from grade, term, DTI, income and purpose, and quantify each factor while controlling for the others.
+- Build a logistic regression or gradient-boosted model to estimate probability of charge-off from grade, term, DTI, income and purpose, and quantify each factor while controlling for the others. Click here https://github.com/tobezhanabi/loan-default-risk-modeling
 - Add a vintage-curve analysis and expected-loss estimate by segment.
 - Publish the dashboards on Tableau Public and add a stored procedure for the monthly KPI refresh.
 
